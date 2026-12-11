@@ -38,4 +38,4 @@ The platform analyzes microscopic images using a neural network together with a 
 
 ## Developed by
 
-BTI TECH  
+PAITHOLOGY 
